@@ -25,6 +25,7 @@ den = sym2poly(den);
 
 G = minreal(tf(num, den));
 
+load('pitchController.mat', 'C');
 
 Cz = c2d(C, 0.005, 'tustin');
 
