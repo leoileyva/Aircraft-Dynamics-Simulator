@@ -35,4 +35,6 @@ function [A, B] = linearizeAircraft(Xtrim, Utrim, P)
 
     end
 
+   
+
 end
